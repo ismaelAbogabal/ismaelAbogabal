@@ -1,6 +1,6 @@
 # Hi, I'm Ismael 👋
 
-**Backend and mobile developer.** I build distributed systems in **Go** and cross-platform apps in **Flutter**, from the first commit to production, CI/CD, and monitoring.
+**Backend and mobile developer.** I build distributed systems in **Go** and **Rust** and cross-platform apps in **Flutter**, from the first commit to production, CI/CD, and monitoring.
 
 - ⚙️ Currently building a distributed scraping and data platform in Go on Kubernetes
 - 📱 Shipped Flutter apps to Google Play and the App Store, including Android TV
@@ -12,6 +12,17 @@
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~013185f1270a345396)
 
 ## 🚀 Featured projects
+
+### [Plexy](./projects/plexy.md)
+*Nov 2026 to present · Creator*
+
+A Rust framework that builds admin dashboards and REST APIs from annotated Rust types. You describe the models with macros, and Plexy generates the database schema, migrations, API, OpenAPI document, and an htmx dashboard.
+
+- One **schema IR** drives the database, migrations, API, and UI, so models can also be defined in YAML
+- Diff-based migrations, guards and actions, roles and permissions, background tasks, and an **MCP server** for AI agents
+- Powers a ticket data SaaS (with billing and a customer portal) and a CRM
+
+`Rust` `axum` `sqlx` `PostgreSQL` `htmx` `Proc macros`
 
 ### [Ticket Inventory Scraping Platform](./projects/scraper.md)
 *Jul 2024 to present · Main developer*
@@ -49,7 +60,7 @@ A reservation app where customers book time slots and businesses manage their li
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=go,ts,js,dart)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=go,rust,ts,js,dart)](https://skillicons.dev)
 
 **Backend**
 
@@ -66,11 +77,3 @@ A reservation app where customers book time slots and businesses manage their li
 **DevOps and observability**
 
 [![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,githubactions,nginx,prometheus,grafana,linux,git)](https://skillicons.dev)
-
-## 📊 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ismaelAbogabal&theme=dark&hide_border=true" alt="GitHub streak" />
-</p>
-
-![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
