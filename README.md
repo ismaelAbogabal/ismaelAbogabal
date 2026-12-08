@@ -1,116 +1,76 @@
-</div>
-<br>
-<br>
+# Hi, I'm Ismael 👋
 
-<br>
-<br>
-<br>
-<br>
+**Backend and mobile developer.** I build distributed systems in **Go** and cross-platform apps in **Flutter**, from the first commit to production, CI/CD, and monitoring.
 
-### Here are some fun facts about me:
+- ⚙️ Currently building a distributed scraping and data platform in Go on Kubernetes
+- 📱 Shipped Flutter apps to Google Play and the App Store, including Android TV
+- 🧩 I enjoy hard problems: scheduling, offline-first apps, scaling, and debugging production
+- 🤝 Available for freelance work and open to working with people who have great ideas
 
-- 💻 I enjoy solving complex problems and fixing technical issues.
-- 🚀 I’m currently working as A Full-Stack Golang freelancer.
-- 👥 I’m looking to collaborate with people with Amazing Ideas.
-  <br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismael-abogabal-3608a618b/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabalismael@gmail.com)
+[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~013185f1270a345396)
 
-## 📩 Connect with me
+## 🚀 Featured projects
 
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ismael-abogabal-3608a618b/)
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:gabalismael@gmail.com)
-[![Upwork](https://img.shields.io/badge/UpWork-6FDA44?style=for-the-badge&logo=Upwork&logoColor=white)](https://www.upwork.com/freelancers/~013185f1270a345396)
+### [Ticket Inventory Scraping Platform](./projects/scraper.md)
+*Jul 2024 to present · Main developer*
 
-<br/>
-<br>
-<br>
+A distributed system that collects ticket inventory for live events, processes it for each team, and exports it to broker platforms automatically. I built it in Node.js, then redesigned and rewrote it in Go.
 
-<br>
-<br>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ismaelAbogabal&theme=darkhub&column=-1&margin-w=15">
-</p>
+- Scheduler, queue, and autoscaled workers on **Kubernetes** (Helm, KEDA)
+- Pluggable scrapers, proxy and session health management, and a multi-tenant dashboard with RBAC
+- Full observability with **OpenTelemetry, Prometheus, Grafana, and Loki**
 
-<p align="center">
-  <img height="150" width="150" src="assets/left.webp">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=ismaelAbogabal&theme=dark&hide_border=true"/>
-  <img height="150" width="150" src="assets/right.webp">
-</p>
+`Go` `PostgreSQL` `RabbitMQ` `Kubernetes` `HTMX` `GitHub Actions`
 
-#
+### [MAWAQIT, Android TV](./projects/mawaqit.md)
+*Jan 2022 to Nov 2023 · Android TV developer* · [Google Play](https://play.google.com/store/apps/details?id=com.mawaqit.androidtv)
 
-**𝙻𝙰𝙽𝙶𝚄𝙰𝙶𝙴𝚂 𝙰𝙽𝙳 𝚃𝙾𝙾𝙻𝚂:**
+The app that runs on screens in mosques and shows prayer times, the Adhan, and announcements.
 
-<img align="left" height="400px" width="300px" alt="𝙶𝙸𝙵" src="https://user-images.githubusercontent.com/89584431/216820527-3547f251-7d3e-4362-92eb-c2fd8fc0192a.gif"/>
-<br/>
+- Built a **declarative scheduling system**: developers describe screens or sequences of screens with start times and durations, and the app runs them
+- **Offline mode** with long-term caching, plus **automatic updates** for TVs nobody touches
+- **CI/CD** that rolls releases out to Google Play, and **Crowdin** automation for 20+ languages
 
-<br/>
+`Flutter` `Dart` `Android TV` `Crowdin` `CI/CD`
 
-<br/>
+### [Rsrvit](./projects/rsrvit.md)
+*Mobile developer* · [Google Play](https://play.google.com/store/apps/details?id=com.rsrvit.app)
+
+A reservation app where customers book time slots and businesses manage their listings and availability.
+
+- Built the **Android and iOS** apps: map search, calendar booking, payments, chat, and push notifications
+- **CI/CD** with Fastlane and Firebase App Distribution
+
+`Flutter` `Firebase` `Google Maps` `Fastlane`
+
+## 🛠️ Tech stack
 
 **Languages**
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg"></code>
-<br/>
 
-**Code control**
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/github/github-tile.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/gitlab/gitlab-icon.svg"></code>
-<br />
+[![Languages](https://skillicons.dev/icons?i=go,ts,js,dart)](https://skillicons.dev)
 
-**Databases-Cache**
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg"></code>
-<code><img height="40" width="40" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/redis/redis-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/sequelizejs/sequelizejs-icon.svg"></code>
-<br />
+**Backend**
 
-**Frameworks**
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/nestjs/nestjs-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://nextjs.org/favicon.ico"></code>
-<br />
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,nextjs,graphql)](https://skillicons.dev)
 
-**APIS**
-<code><img height="40" width="40" src="https://uxwing.com/wp-content/themes/uxwing/download/web-app-development/rest-api-icon.png"/></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/socketio/socketio-icon.svg"></code>
+**Mobile**
 
-<br />
+[![Mobile](https://skillicons.dev/icons?i=flutter,androidstudio)](https://skillicons.dev)
 
-**Some Other Tools**
+**Databases and messaging**
 
-<code><img height="40" width="40" src="https://www.vectorlogo.zone/logos/ubuntu/ubuntu-icon.svg"></code>
-<code><img height="40" width="40" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/github_copilot/github_copilot-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/nginx/nginx-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/auth0/auth0-icon.svg"></code>
-<code><img height="40" width="40" alt="" src="https://www.vectorlogo.zone/logos/js_webpack/js_webpack-icon.svg"></code>
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,firebase,rabbitmq)](https://skillicons.dev)
 
-#
+**DevOps and observability**
 
-<br/>
+[![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,githubactions,nginx,prometheus,grafana,linux,git)](https://skillicons.dev)
 
-#
+## 📊 GitHub activity
 
-<br/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ismaelAbogabal&theme=dark&hide_border=true" alt="GitHub streak" />
+</p>
 
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-
-**GITHUB STATS :**
-
-<!-- ![𝚐𝚒𝚝𝚑𝚞𝚋 𝚐𝚛𝚊𝚙𝚑](https://github-readme-activity-graph.cyclic.app/graph?username=ismaelAbogabal&theme=react-dark&hide_border=true&area=true) -->
-
-![](./profile-3d-contrib/profile-night-rainbow.svg)
+![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
